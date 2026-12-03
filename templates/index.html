@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ludo Online</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>🎲 Ludo Online</header>
+<div class="wrap">
+  <div id="boardWrap"><div id="board"></div></div>
+  <div class="side">
+    <div class="card" id="landing">
+      <input id="name" placeholder="Tera naam" maxlength="12">
+      <button id="create">Room banao</button>
+      <div class="row"><input id="code" placeholder="Room code" maxlength="4"><button id="join">Join</button></div>
+    </div>
+    <div class="card hidden" id="room">
+      <div class="row between">Room <b id="rcode"></b><button id="copy" class="small">Link copy</button></div>
+      <ul id="players"></ul>
+      <button id="start" class="hidden">Game shuru karo</button>
+      <div id="dicebox" class="hidden"><div id="dice">🎲</div><button id="roll">Dice phenko</button></div>
+      <div id="status"></div>
+    </div>
+    <div class="card"><h3>Chat</h3><div id="chat"></div>
+      <div class="row"><input id="msg" placeholder="Message likho" maxlength="200"><button id="send" class="small">Bhejo</button></div></div>
+    <div class="card"><h3>Leaderboard</h3><ol id="lb"></ol></div>
+  </div>
+</div>
+<div id="toast"></div>
+<script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
